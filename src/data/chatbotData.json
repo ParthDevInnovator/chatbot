@@ -1,0 +1,49 @@
+{
+  "responses": [
+    {
+      "keywords": ["time", "timing", "college hours", "open", "close"],
+      "answer": "The college timings are from 9:00 AM to 5:00 PM, Monday to Friday."
+    },
+    {
+      "keywords": ["holiday", "vacation", "off"],
+      "answer": "The next scheduled holiday is for Diwali, starting from November 1st. Please check the official academic calendar for a detailed list."
+    },
+    {
+      "keywords": ["exam", "schedule", "date sheet"],
+      "answer": "The mid-semester exam schedule has been released. You can find it on the main notice board and on the student portal."
+    },
+    {
+      "keywords": ["syllabus"],
+      "answer": "You can find the official GTU syllabus here: <a href='https://www.gtu.ac.in/Syllabus.aspx' target='_blank' class='text-blue-400 hover:underline'>GTU Syllabus Link</a>."
+    },
+    {
+      "keywords": ["student portal", "portal"],
+      "answer": "Access the student portal here: <a href='https://www.gtu.ac.in/student.aspx' target='_blank' class='text-blue-400 hover:underline'>Student Portal Link</a>."
+    },
+    {
+      "keywords": ["gtu be updates", "updates"],
+      "answer": "For the latest GTU BE updates, visit this page: <a href='https://www.gtu.ac.in/Circular.aspx' target='_blank' class='text-blue-400 hover:underline'>GTU BE Updates</a>."
+    },
+    {
+      "keywords": ["100 point activity", "activity portal"],
+      "answer": "The 100 Point Activity Portal is available here: <a href='http://100points.gtu.ac.in/' target='_blank' class='text-blue-400 hover:underline'>100 Point Activity Portal</a>."
+    },
+    {
+      "keywords": ["old papers", "previous papers", "question papers"],
+      "answer": "You can find GTU's old question papers here: <a href='https://www.gtu.ac.in/pastpapernet.aspx' target='_blank' class='text-blue-400 hover:underline'>GTU Old Papers</a>."
+    },
+    {
+      "keywords": ["results", "gtu result"],
+      "answer": "Check your results on the official GTU Results portal: <a href='https://www.gturesults.in/' target='_blank' class='text-blue-400 hover:underline'>GTU Results Portal</a>."
+    },
+    {
+      "keywords": ["contact", "phone", "number"],
+      "answer": "Admin Office: (079) 1234 5678. For department-specific numbers, please visit the contact page."
+    },
+    {
+      "keywords": ["hello", "hi", "hey"],
+      "answer": "Hello! How can I help you today?"
+    }
+  ],
+  "default": "I'm sorry, I don't understand that question. Please try asking something else related to college timings, exams, holidays, or important links."
+}

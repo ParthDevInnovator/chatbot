@@ -1,0 +1,24 @@
+{
+  "departments": [
+    {
+      "name": "Computer Engineering",
+      "faculty": [
+        { "name": "Dr. Anjali Verma", "designation": "Professor & HOD", "qualification": "Ph.D. in AI", "contact": "anjali.v@college.edu" },
+        { "name": "Prof. Sameer Kumar", "designation": "Associate Professor", "qualification": "M.Tech in CSE", "contact": "sameer.k@college.edu" }
+      ]
+    },
+    {
+      "name": "Information Technology",
+      "faculty": [
+        { "name": "Dr. Ritu Sharma", "designation": "Professor & HOD", "qualification": "Ph.D. in Cybersecurity", "contact": "ritu.s@college.edu" },
+        { "name": "Prof. Vikram Singh", "designation": "Assistant Professor", "qualification": "M.Tech in IT", "contact": "vikram.s@college.edu" }
+      ]
+    },
+    {
+      "name": "Mechanical Engineering",
+      "faculty": [
+        { "name": "Dr. Alok Nath", "designation": "Professor & HOD", "qualification": "Ph.D. in Robotics", "contact": "alok.n@college.edu" }
+      ]
+    }
+  ]
+}

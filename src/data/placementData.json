@@ -1,0 +1,41 @@
+[
+  {
+    "branch": "Computer Engineering",
+    "studentsPlaced": 180,
+    "totalStudents": 200,
+    "highestPackage": "₹25 LPA",
+    "averagePackage": "₹8.5 LPA"
+  },
+  {
+    "branch": "Information Technology",
+    "studentsPlaced": 175,
+    "totalStudents": 190,
+    "highestPackage": "₹22 LPA",
+    "averagePackage": "₹8.2 LPA"
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "studentsPlaced": 150,
+    "totalStudents": 180,
+    "highestPackage": "₹15 LPA",
+    "averagePackage": "₹6.0 LPA"
+  },
+  {
+    "branch": "Civil Engineering",
+    "studentsPlaced": 120,
+    "totalStudents": 160,
+    "highestPackage": "₹12 LPA",
+    "averagePackage": "₹5.5 LPA"
+  },
+  {
+    "branch": "Electrical Engineering",
+    "studentsPlaced": 140,
+    "totalStudents": 170,
+    "highestPackage": "₹18 LPA",
+    "averagePackage": "₹6.5 LPA"
+  },
+  {
+    "branch": "ICT Engineering",
+    "isNew": true
+  }
+]

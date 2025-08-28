@@ -1,0 +1,14 @@
+[
+  {
+    "building": "A-Block (Main Building)",
+    "departments": ["Administration Office", "Library", "Computer Engineering", "Information Technology"]
+  },
+  {
+    "building": "B-Block (Workshop)",
+    "departments": ["Mechanical Engineering", "Civil Engineering Workshop", "Electrical Labs"]
+  },
+  {
+    "building": "C-Block (New Wing)",
+    "departments": ["ICT Engineering", "Electronics & Communication", "Student Canteen"]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Computer Engineering",
+    "hod": "Dr. Anjali Verma",
+    "students": 750,
+    "facilities": ["High-Performance Computing Lab", "AI & ML Center", "IoT Lab"]
+  },
+  {
+    "name": "Information Technology",
+    "hod": "Dr. Ritu Sharma",
+    "students": 720,
+    "facilities": ["Cybersecurity Lab", "Mobile App Development Center", "Cloud Computing Lab"]
+  },
+  {
+    "name": "Mechanical Engineering",
+    "hod": "Dr. Alok Nath",
+    "students": 680,
+    "facilities": ["Robotics Lab", "CNC Machine Workshop", "Thermal Engineering Lab"]
+  }
+]
